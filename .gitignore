@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data blocks
+data/raw/*.csv
+data/processed/*.csv
+.ipynb_checkpoints/
